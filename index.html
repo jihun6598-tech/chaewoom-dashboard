@@ -530,6 +530,21 @@ html[data-theme="light"] .seg-btn.is-on{color:var(--gold)}
   *{animation-duration:.001ms!important;transition-duration:.001ms!important}
 }
 </style>
+<style>
+/* ===== iOS 홈 화면 웹앱(PWA) 안전영역 보정 =====
+   apple-mobile-web-app-status-bar-style: black-translucent 로 실행하면
+   페이지가 상태바(노치·다이나믹 아일랜드) 아래까지 확장되므로,
+   콘텐츠가 가려지지 않도록 안전영역만큼 여백을 준다.
+   사파리 일반 탭에서는 env() 값이 0이라 기존 모습 그대로다. */
+@supports (padding: env(safe-area-inset-top)) {
+  body{
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+    box-sizing: border-box;
+  }
+  #toast{ bottom: calc(26px + env(safe-area-inset-bottom)); }
+}
+</style>
 </head>
 <body>
 <noscript>
