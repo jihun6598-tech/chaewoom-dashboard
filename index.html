@@ -518,6 +518,80 @@ html[data-theme="light"] .reco-badge.rev{color:#0B6B4A}
 .reco-note .btn{padding:4px 8px;font-size:10.5px}
 .reco-empty{grid-column:1 / -1;font-size:12px;color:var(--muted);padding:8px 2px}
 
+/* ============ keyword competition board ============ */
+.kb-sum{display:grid;gap:8px;grid-template-columns:repeat(2,1fr);margin-bottom:12px}
+@media (min-width:760px){ .kb-sum{grid-template-columns:repeat(4,1fr)} }
+.kb-stat{
+  background:linear-gradient(158deg,var(--card-2),var(--card));
+  border:1px solid var(--line-soft);border-radius:14px;padding:11px 12px;
+}
+.kb-stat .k{font-size:10.5px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.kb-stat .v{font-size:20px;font-weight:800;letter-spacing:-.04em;margin-top:2px;line-height:1.15}
+.kb-stat .v i{font-style:normal;font-size:11.5px;font-weight:700;color:var(--muted);margin-left:3px;letter-spacing:0}
+.kb-disclaimer{
+  font-size:11px;color:var(--muted);line-height:1.5;margin:-2px 0 10px;
+  padding-left:9px;border-left:2px solid var(--line);
+}
+.kb{background:var(--card);border:1px solid var(--line-soft);border-radius:16px;overflow:hidden}
+.kb-head{display:none}
+.kb-row{display:grid;gap:8px;padding:12px 13px;border-bottom:1px solid var(--line-soft)}
+.kb-row:last-child{border-bottom:0}
+.kb-row.hide{display:none}
+.kb-kw{min-width:0}
+.kb-kw h4{font-size:13.5px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.kb-note{font-size:10.8px;color:var(--muted);line-height:1.45;margin-top:3px}
+.kb-brand{font-size:9.5px;font-weight:800;padding:2px 6px;border-radius:5px;line-height:1.4;flex:0 0 auto}
+.kb-brand.surgery{background:var(--gold-soft);color:var(--gold)}
+.kb-brand.class{background:var(--red-soft);color:var(--red)}
+.kb-brand.noa{background:var(--blue-soft);color:var(--blue)}
+html[data-theme="light"] .kb-brand.surgery{color:#6F5308}
+html[data-theme="light"] .kb-brand.class{color:#A2123A}
+html[data-theme="light"] .kb-brand.noa{color:#23499F}
+.kb-m{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px}
+.kb-cell{display:flex;align-items:baseline;gap:6px;min-width:0;font-size:12px;font-weight:700;color:var(--text-2)}
+.kb-l{font-size:9.5px;font-weight:800;color:var(--muted);letter-spacing:.02em;flex:0 0 auto}
+.kb-cell b{font-size:13px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.kb-cell b i{font-style:normal;font-size:10px;color:var(--muted);font-weight:700}
+.kb-total{font-variant-numeric:tabular-nums}
+.kb-sub{font-size:9.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+.kb-grade{font-size:10.5px;font-weight:800;padding:3px 7px;border-radius:6px;line-height:1.3;white-space:nowrap}
+.kb-grade.g-hi{background:var(--red-soft);color:var(--red)}
+.kb-grade.g-mid{background:var(--gold-soft);color:var(--gold-2)}
+html[data-theme="light"] .kb-grade.g-mid{color:var(--gold)}
+.kb-grade.g-low{background:var(--green-soft);color:var(--green)}
+.kb-rankwrap{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+.kb-rank{font-size:15px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+.kb-rank.top{color:var(--gold)}
+.kb-rank.none{font-size:11.5px;font-weight:800;color:var(--muted)}
+.kb-rankwrap .delta{font-size:10px;padding:2px 5px}
+.kb-badge{font-size:10.5px;font-weight:800;padding:4px 8px;border-radius:7px;line-height:1.3;white-space:nowrap;display:inline-block}
+.kb-badge.b-def{background:var(--red-soft);color:var(--red)}
+.kb-badge.b-keep{background:var(--green-soft);color:var(--green)}
+.kb-badge.b-attack{background:var(--gold-soft);color:var(--gold)}
+.kb-badge.b-top{background:var(--gold);color:#161105}
+.kb-badge.b-rise{background:var(--blue-soft);color:var(--blue)}
+html[data-theme="light"] .kb-badge.b-attack{color:#6F5308}
+html[data-theme="light"] .kb-badge.b-top{color:#fff}
+@media (min-width:820px){
+  .kb-head{
+    display:grid;grid-template-columns:minmax(190px,1.85fr) 84px 116px 74px 96px minmax(100px,.95fr);
+    gap:12px;align-items:center;padding:9px 14px;
+    background:var(--card-2);border-bottom:1px solid var(--line-soft);
+    font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.02em;
+  }
+  .kb-head em{font-style:normal;font-weight:700;opacity:.72}
+  .kb-row{
+    grid-template-columns:minmax(190px,1.85fr) 84px 116px 74px 96px minmax(100px,.95fr);
+    gap:12px;align-items:center;padding:11px 14px;
+  }
+  .kb-m{display:contents}
+  .kb-cell{display:block}
+  .kb-cell .kb-l{display:none}
+  .kb-cell .kb-sub{display:block;margin-top:2px}
+}
+.kb-basis{margin-top:10px}
+.kb-basis b{color:var(--text-2)}
+
 /* ============ footer ============ */
 footer{
   margin-top:30px;padding-top:16px;border-top:1px solid var(--line-soft);
@@ -839,10 +913,244 @@ html[data-theme="light"] .seg-btn.is-on{color:var(--gold)}
     <div class="kw-list" id="kwList"></div>
   </section>
 
+  <!-- 키워드 검색·경쟁도 보드
+       갱신: 네이버 블로그 검색 문서수(section.blog.naver.com 총 문서수, 집계 상한 1,000) +
+       search.naver.com 블로그 탭 관련도순 상위 30건의 발행시점·업체 블로그 수를 실측해
+       아래 .kb-row 값을 고친다. 검색량(월간 절대치)은 검색광고 API 미연결이라 쓰지 않는다.
+       열: 키워드 / 문서수 / 최근 30일(상위 10건) / 경쟁도 / 현재 순위 / 공략 -->
+  <!-- ================= KEYWORD COMPETITION BOARD ================= -->
+  <section id="kwboard">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2 class="sec-title">키워드 검색·경쟁도 보드</h2>
+      <span class="sec-sub">네이버 블로그 탭 실측 · 2026-12-03 23:35 기준</span>
+    </div>
+    <div class="kb-sum">
+      <div class="kb-stat"><div class="k">실측 키워드</div><div class="v">15<i>개</i></div></div>
+      <div class="kb-stat"><div class="k">블로그 탭 1위</div><div class="v">8<i>/ 15</i></div></div>
+      <div class="kb-stat"><div class="k">최우선 공략</div><div class="v">4<i>개</i></div></div>
+      <div class="kb-stat"><div class="k">상위 10건 중 30일 내 글</div><div class="v">69<i>/ 150</i></div></div>
+    </div>
+    <div class="toolbar" id="kbFilters" role="tablist" aria-label="키워드 보드 필터">
+      <button class="tab on" data-filter="all" role="tab" aria-selected="true">전체<span class="n">15</span></button>
+      <button class="tab" data-filter="surgery" role="tab" aria-selected="false">채움 시술<span class="n">7</span></button>
+      <button class="tab" data-filter="class" role="tab" aria-selected="false">채움 수강<span class="n">4</span></button>
+      <button class="tab" data-filter="noa" role="tab" aria-selected="false">노아스킨랩<span class="n">4</span></button>
+      <span class="hint">관련도순 상위 30건 · 순위는 채움(jihun0577)·노아스킨(noahlabb) 글의 최고 순위</span>
+    </div>
+    <p class="kb-disclaimer">검색량(월간 절대치)은 네이버 검색광고 API 미연결로 제공하지 않고, 문서수·경쟁도·순위 기반으로 표시합니다.</p>
+    <div class="kb" id="kbBoard">
+      <div class="kb-head" aria-hidden="true">
+        <span>키워드</span><span>문서수</span><span>최근 30일<em>(상위 10건)</em></span><span>경쟁도</span><span>현재 순위</span><span>공략</span>
+      </div>
+      <div class="kb-row" data-brand="surgery">
+        <div class="kb-kw">
+          <h4>광주두피문신 <span class="kb-brand surgery">채움 시술</span></h4>
+          <div class="kb-note">상위 10건 모두 30일 내 새 글 · 업체 6곳(새결·모노브로·BROW:ISM·여성헤어라인·디피스칼프·전주탈모커버)이 상단을 나눠 씀</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">1,000+</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>10<i>/10</i></b><span class="kb-sub">7일 8건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-hi">상</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank top">1위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-def">방어 집중</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="surgery">
+        <div class="kb-kw">
+          <h4>상무지구두피문신 <span class="kb-brand surgery">채움 시술</span></h4>
+          <div class="kb-note">상위 10건 중 4건이 눈썹·속눈썹 후기 — 두피문신 전용 경쟁은 얕고 우리 글이 4일 전 1위</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">1,000+</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>6<i>/10</i></b><span class="kb-sub">7일 4건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-mid">중</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank top">1위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-keep">유지</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="surgery">
+        <div class="kb-kw">
+          <h4>수완지구두피문신 <span class="kb-brand surgery">채움 시술</span></h4>
+          <div class="kb-note">모노브로(2·6위)·JK두피부띠크(7·9위)·밀도랩·탈모퀸이 상단 — 모노브로가 1주 전 새 글</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">1,000+</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>6<i>/10</i></b><span class="kb-sub">7일 4건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-hi">상</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank top">1위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-def">방어 집중</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="surgery">
+        <div class="kb-kw">
+          <h4>첨단두피문신 <span class="kb-brand surgery">채움 시술</span></h4>
+          <div class="kb-note">뷰티라움·알로하뷰티 같은 눈썹·반영구 글이 상위 — 두피문신 정확 매칭 글은 우리 1위뿐</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">1,000+</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>9<i>/10</i></b><span class="kb-sub">7일 5건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-hi">상</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank top">1위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-def">방어 집중</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="surgery">
+        <div class="kb-kw">
+          <h4>광주삭발두피문신 <span class="kb-brand surgery">채움 시술</span></h4>
+          <div class="kb-note">기브유 3건·밀도랩·디피스칼프·CHAPTER — 추적 키워드 중 상위권 업체 밀도가 가장 높음</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">1,000+</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>6<i>/10</i></b><span class="kb-sub">7일 3건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-hi">상</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank top">1위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-def">방어 집중</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="surgery">
+        <div class="kb-kw">
+          <h4>광주두피문신 잘하는곳 <span class="kb-brand surgery">채움 시술</span></h4>
+          <div class="kb-note">기브유 1위·최스날·BROW:ISM·새결·전주탈모커버 — 5→4위로 회복했지만 1위와 격차가 남음</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">1,000+</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>10<i>/10</i></b><span class="kb-sub">7일 5건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-hi">상</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank ">4위</span><span class="delta up">▲1</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-attack">집중 공략</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="surgery">
+        <div class="kb-kw">
+          <h4>광주봉선동두피문신 <span class="kb-brand surgery">채움 시술</span></h4>
+          <div class="kb-note">문서 337건·30일 내 글 2건 — 남구·봉선동 전용 글이 사실상 없음(우리 글 30위 밖)</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">337</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>2<i>/10</i></b><span class="kb-sub">7일 0건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-low">하</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank none">30위 밖</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-top">최우선 공략</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="class">
+        <div class="kb-kw">
+          <h4>광주두피문신수강 <span class="kb-brand class">채움 수강</span></h4>
+          <div class="kb-note">전주탈모커버(1·6위)·모노브로(2위)·기브유(3위) — 3→4위로 내려왔고 상단 3곳이 모두 교육 글</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">1,000+</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>7<i>/10</i></b><span class="kb-sub">7일 4건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-hi">상</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank ">4위</span><span class="delta down">▼1</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-attack">집중 공략</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="class">
+        <div class="kb-kw">
+          <h4>목포두피문신수강 <span class="kb-brand class">채움 수강</span></h4>
+          <div class="kb-note">상위 10건이 전부 6개월 이상 된 글 — 11-28 임시저장 초안을 발행하면 상단을 새로 장악할 수 있음</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">755</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>0<i>/10</i></b><span class="kb-sub">7일 0건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-mid">중</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank top">1위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-keep">유지</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="class">
+        <div class="kb-kw">
+          <h4>순천두피문신수강 <span class="kb-brand class">채움 수강</span></h4>
+          <div class="kb-note">올커버·림오브제·람보smp·케이도트·잉크본 등 학원 7곳이 격전 — 12-03 01:42 발행 글이 1위</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">732</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>5<i>/10</i></b><span class="kb-sub">7일 1건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-hi">상</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank top">1위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-def">방어 집중</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="class">
+        <div class="kb-kw">
+          <h4>여수두피문신수강 <span class="kb-brand class">채움 수강</span></h4>
+          <div class="kb-note">상위 10건 중 8곳이 업체·학원 — 우리 3위는 순천 글, 여수 전용 글은 10·12위에 있음</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">581</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>3<i>/10</i></b><span class="kb-sub">7일 1건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-mid">중</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank ">3위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-rise">상승 노림</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="noa">
+        <div class="kb-kw">
+          <h4>광주튼살커버 <span class="kb-brand noa">노아스킨랩</span></h4>
+          <div class="kb-note">스킨새로이 3건 포함 상위 10건이 모두 1년 전 글 — 2025-02 글(6위) 하나로 갱신 공백이 큼</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">1,000+</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>0<i>/10</i></b><span class="kb-sub">7일 0건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-mid">중</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank ">6위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-top">최우선 공략</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="noa">
+        <div class="kb-kw">
+          <h4>광주팔안쪽튼살커버 <span class="kb-brand noa">노아스킨랩</span></h4>
+          <div class="kb-note">문서 92건으로 가장 얇음 — 12-01 14:19 글이 유일한 관련 신규 글(8→9위)</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">92</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>1<i>/10</i></b><span class="kb-sub">7일 1건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-low">하</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank ">9위</span><span class="delta down">▼1</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-top">최우선 공략</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="noa">
+        <div class="kb-kw">
+          <h4>광주배튼살커버 <span class="kb-brand noa">노아스킨랩</span></h4>
+          <div class="kb-note">상위 10건이 임산부 일상 글 — '배튼살 커버' 정확 매칭 글이 없어 1편으로 상단 진입 가능</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">736</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>4<i>/10</i></b><span class="kb-sub">7일 2건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-low">하</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank none">30위 밖</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-top">최우선 공략</span></div>
+        </div>
+      </div>
+      <div class="kb-row" data-brand="noa">
+        <div class="kb-kw">
+          <h4>광주종아리튼살커버 <span class="kb-brand noa">노아스킨랩</span></h4>
+          <div class="kb-note">우리 글이 1·6·8위지만 모두 2025년 글 — 스킨새로이·모이라에스테틱이 5건</div>
+        </div>
+        <div class="kb-m">
+          <div class="kb-cell"><span class="kb-l">문서수</span><b class="kb-total">757</b></div>
+          <div class="kb-cell"><span class="kb-l">최근 30일</span><b>0<i>/10</i></b><span class="kb-sub">7일 0건</span></div>
+          <div class="kb-cell"><span class="kb-l">경쟁도</span><span class="kb-grade g-mid">중</span></div>
+          <div class="kb-cell"><span class="kb-l">현재 순위</span><span class="kb-rankwrap"><span class="kb-rank top">1위</span></span></div>
+          <div class="kb-cell"><span class="kb-l">공략</span><span class="kb-badge b-keep">유지</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="note-box kb-basis">
+      <b>측정 기준</b> — ①문서수: 네이버 블로그 검색(section.blog.naver.com) 총 문서수, 네이버 집계 상한이 1,000이라 <b>1,000+</b>는 상한 도달을 뜻합니다. ②최근 30일: search.naver.com 블로그 탭 관련도순 <b>상위 10건</b> 가운데 30일 안에 발행된 글 수(괄호 안은 7일).
+      ③경쟁도: 문서수(800+ / 400~799 / 400 미만) + 최신성(8건+ / 4~7건 / 3건 이하) + 상위 10건의 업체·원장·학원 블로그 수(7곳+ / 4~6곳 / 3곳 이하)를 합산해 상·중·하로 나눈 값입니다.
+      ④현재 순위: 같은 상위 30건 안에서 채움(jihun0577)·노아스킨(noahlabb) 글의 최고 순위, 없으면 ‘30위 밖’. ▲▼는 12-03 07:14 아침 스캔 대비입니다.
+      ⑤공략 배지: 1위·경쟁 상=방어 집중, 1위·중하=유지, 2~5위·상=집중 공략, 2~5위·중하=상승 노림, 6위 이하·30위 밖=최우선 공략.
+    </div>
+  </section>
+
   <!-- ================= PIPELINE ================= -->
   <section id="pipeline">
     <div class="sec-head">
-      <span class="sec-num">03</span>
+      <span class="sec-num">04</span>
       <h2 class="sec-title">콘텐츠 파이프라인 &amp; 카드뉴스 스튜디오</h2>
       <span class="sec-sub">발행은 지훈님 몫 · 캡션은 복사해서 바로 붙이면 됩니다</span>
     </div>
@@ -858,7 +1166,7 @@ html[data-theme="light"] .seg-btn.is-on{color:var(--gold)}
   <!-- ================= CHECKLIST ================= -->
   <section id="today">
     <div class="sec-head">
-      <span class="sec-num">04</span>
+      <span class="sec-num">05</span>
       <h2 class="sec-title">오늘의 체크리스트 &amp; 성장 전략</h2>
       <span class="sec-sub">체크 상태는 이 기기에 저장됩니다</span>
     </div>
@@ -910,7 +1218,7 @@ html[data-theme="light"] .seg-btn.is-on{color:var(--gold)}
   <!-- ================= RECOMMENDED KEYWORDS ================= -->
   <section id="reco">
     <div class="sec-head">
-      <span class="sec-num">05</span>
+      <span class="sec-num">06</span>
       <h2 class="sec-title">오늘의 추천 키워드</h2>
       <span class="sec-sub">4개 블로그 · 복사 버튼을 누르면 바로 클립보드에 담깁니다</span>
     </div>
@@ -1966,6 +2274,24 @@ html[data-theme="light"] .seg-btn.is-on{color:var(--gold)}
       const label = btn.getAttribute("data-copy-label") || "키워드";
       copyText(val).then(function(ok){
         toast(ok ? label + "를 복사했습니다" : "복사가 차단되었습니다 — 길게 눌러 복사하세요");
+      });
+    });
+  }
+
+  /* ---------- keyword competition board ---------- */
+  const kbBoard = $("#kbBoard");
+  const kbFilters = $("#kbFilters");
+  if(kbFilters && kbBoard){
+    kbFilters.addEventListener("click", function(e){
+      const b = e.target.closest(".tab");
+      if(!b) return;
+      $$(".tab", this).forEach(function(t){ t.classList.remove("on"); t.setAttribute("aria-selected","false"); });
+      b.classList.add("on");
+      b.setAttribute("aria-selected","true");
+      const f = b.getAttribute("data-filter");
+      $$(".kb-row", kbBoard).forEach(function(row){
+        const brand = row.getAttribute("data-brand");
+        row.classList.toggle("hide", !(f === "all" || brand === f));
       });
     });
   }
