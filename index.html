@@ -2161,6 +2161,7 @@ html[data-theme="light"] .seg-btn.is-on{color:var(--gold)}
   function cardBadge(cur, prev){
     const n = function(v){ const m = String(v).match(/^(\d+)/); return m ? Number(m[1]) : null; };
     const a = n(prev), b = n(cur);
+    if(b === null && a === null) return '<span class="chip">통합 1p 없음</span>';
     if(b === null) return '<span class="chip red">통합 1p 이탈</span>';
     if(a === null) return '<span class="chip">통합 ' + esc(cur) + '</span>';
     if(b < a) return '<span class="chip good">통합 ' + esc(cur) + ' ▲</span>';
